@@ -154,6 +154,11 @@ section {
   align-items: center;
   text-align: center;
   gap: 10px;
+  transition: transform 0.2s ease;
+}
+
+.cartao-tecnologia:hover {
+  transform: scale(1.1);
 }
 
 .icone-tecnologia {
@@ -184,6 +189,11 @@ section {
   border: 1px solid #334155;
   border-radius: 12px;
   padding: 28px;
+  transition: transform 0.2s ease;
+}
+
+.grupo-habilidades:hover {
+  transform: scale(1.1);
 }
 
 .habilidades-titulo {
