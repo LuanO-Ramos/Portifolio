@@ -15,10 +15,14 @@ a {
   text-decoration: none;
 }
 
-.conteiner {
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 0 20px;
+section {
+  display: flex;
+  justify-content: center;
+}
+
+.caixa {
+  width: 50%;
+  padding: 20px;
 }
 
 .cabecalho {
@@ -48,22 +52,15 @@ a {
 
 .botao-menu {
   display: none;
-  flex-direction: column;
+  align-items: center;
   justify-content: center;
-  gap: 5px;
   width: 40px;
   height: 40px;
-  padding: 0 8px;
   border: 1px solid #334155;
   border-radius: 8px;
   background-color: #1e293b;
+  font-size: 20px;
   cursor: pointer;
-}
-
-.barra-menu {
-  height: 2px;
-  width: 100%;
-  background-color: #ffffff;
 }
 
 .lista-navegacao {
@@ -96,20 +93,19 @@ a {
 }
 
 #inicio {
-  scroll-margin-top: 68px;
-  padding: 80px 0;
+  padding: 80px;
 }
 
 .apresentacao-conteudo {
+  width: 100%;
   max-width: 1000px;
-  margin: 0 auto;
-  padding: 0 20px;
+  padding: 20px;
   display: flex;
   align-items: center;
   gap: 40px;
 }
 
-.apresentacao-foto {
+.foto {
   width: 200px;
   height: 200px;
   object-fit: cover;
@@ -120,8 +116,14 @@ a {
   max-width: 600px;
 }
 
-.apresentacao-titulo {
+.apresentacao-nome {
   font-size: 42px;
+  margin-bottom: 8px;
+}
+
+.apresentacao-titulo {
+  font-size: 22px;
+  font-weight: 600;
   margin-bottom: 16px;
 }
 
@@ -131,7 +133,6 @@ a {
 }
 
 #tecnologias {
-  scroll-margin-top: 68px;
   padding: 70px 0;
   background-color: #132038;
 }
@@ -143,8 +144,7 @@ a {
 }
 
 .cartao-tecnologia {
-  flex: 1;
-  min-width: 240px;
+  width: calc((100% - 40px) / 3);
   background-color: #1e293b;
   border: 1px solid #334155;
   border-radius: 12px;
@@ -170,8 +170,7 @@ a {
 }
 
 #skills {
-  scroll-margin-top: 68px;
-  padding: 70px 0;
+  padding: 70px;
 }
 
 .colunas-habilidades {
@@ -180,7 +179,7 @@ a {
 }
 
 .grupo-habilidades {
-  flex: 1;
+  width: 100%;
   background-color: #1e293b;
   border: 1px solid #334155;
   border-radius: 12px;
@@ -205,8 +204,7 @@ a {
 }
 
 #contato {
-  scroll-margin-top: 68px;
-  padding: 70px 0;
+  padding: 70px;
   background-color: #132038;
 }
 
@@ -217,7 +215,7 @@ a {
 }
 
 .item-contato {
-  flex: 1;
+  width: 100%;
 }
 
 .link-contato {
@@ -241,6 +239,8 @@ a {
 }
 
 .rodape {
+  display: flex;
+  justify-content: center;
   background-color: #0f172a;
   border-top: 1px solid #334155;
   padding: 24px 0;
@@ -249,9 +249,9 @@ a {
 }
 
 .rodape-conteudo {
+  width: 100%;
   max-width: 1000px;
-  margin: 0 auto;
-  padding: 0 20px;
+  padding: 20px;
   text-align: center;
 }
 
@@ -286,7 +286,7 @@ a {
   }
 
   #inicio {
-    padding: 50px 0;
+    padding: 50px;
   }
 
   .apresentacao-conteudo {
@@ -295,13 +295,21 @@ a {
     gap: 24px;
   }
 
-  .apresentacao-foto {
+  .foto {
     width: 160px;
     height: 160px;
   }
 
-  .apresentacao-titulo {
+  .apresentacao-nome {
     font-size: 30px;
+  }
+
+  .apresentacao-titulo {
+    font-size: 18px;
+  }
+
+  .cartao-tecnologia {
+    width: 100%;
   }
 
   .colunas-habilidades {
@@ -310,5 +318,9 @@ a {
 
   .lista-links-contato {
     flex-direction: column;
+  }
+
+  .caixa {
+    width: 100%;
   }
 }
